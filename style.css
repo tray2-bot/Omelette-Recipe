@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: "Outfit", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(30, 54%, 90%);
+    line-height: 1.8;
+}
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+.container{
+    background-color:hsl(0, 0%, 100%) ;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    width: 45.5rem;
+}
+.info h1{
+    font-family: "Young serif", sans-serif;
+    margin: 10px 0 10px;
+    font-size: 2.4rem;
+}
+.info p{
+    margin: 1.5rem 0;
+}
+.prep-time{
+    background-color: hsl(330, 100%, 98%);
+    list-style: inside;
+    padding: 20px;
+    border-radius: 1rem;
+}
+.prep-time h3{
+    color: hsl(332, 51%, 32%);
+}
+
+.seasoning{
+    margin-top: 1.5rem;
+    padding-left: 5px;
+}
+h2{
+    font-family: "Young serif", sans-serif;
+    font-size: 2rem;
+    color:hsl(14, 45%, 36%) ;
+}
+.seasoning ul{
+    padding-left: 1rem;
+}
+.seasoning ul li{
+    padding-left: 20px;
+}
+hr{
+    margin: 2rem 0 2rem;
+}
+.num{
+    margin-left: 1.5rem;
+    font-size: 15px;
+}
+.num li{
+    margin-bottom: 1rem;
+}
+.num li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+.head{
+    font-weight: bold;
+}
+.nutrition{
+    margin-top: 1rem;
+}
+.nutrition div{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid hsl(30, 10%, 34%);
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+.nutrition span{
+    color: hsl(24, 5%, 18%);
+}
+.nutrition div:last-child{
+    border-bottom: none;
+}
+@media (max-width:767px) {
+    .container{
+        width: 34rem;
+    }
+}
+@media (max-width:575px) {
+    .container{
+        width: 27rem;
+        padding: 20px;
+    }
+    .info h1{
+        font-size: 2rem;
+    }
+}
+@media (max-width:460px) {
+    .container{
+        width: 19rem;
+        padding: 9px;
+    }
+    .info h1{
+        font-size: 1.5rem;
+    }
+    .prep-time{
+        padding: 15px;
+    }
+}
